@@ -1,0 +1,96 @@
+<svg width="120" height="144" viewBox="0 0 1000 1200" fill="none" xmlns="http://www.w3.org/2000/svg" class="absolute inset-0 pointer-events-none" style="filter: drop-shadow(rgba(14, 165, 233, 0.4) 0px 0px 18px); transition: filter 0.5s ease-in-out, height 0.3s ease-in-out, transform 0.3s ease-in-out; overflow: visible;"><style>
+          @keyframes sparkle {
+            0%, 100% { opacity: 0.3; transform: scale(1); }
+            50% { opacity: 1; transform: scale(1.2); }
+          }
+          .sparkle-dot {
+            animation: sparkle 2s infinite ease-in-out;
+          }
+          @keyframes glint {
+            0% { transform: translateX(-100%) rotate(45deg); }
+            20% { transform: translateX(200%) rotate(45deg); }
+            100% { transform: translateX(200%) rotate(45deg); }
+          }
+          .blade-glint {
+            animation: glint 4s infinite ease-in-out;
+          }
+          @keyframes drip {
+            0% { transform: translateY(0); opacity: 0.8; }
+            70% { transform: translateY(20px); opacity: 1; }
+            100% { transform: translateY(40px); opacity: 0; }
+          }
+          .blood-drip {
+            animation: drip 3s infinite ease-in;
+          }
+          @keyframes flicker {
+            0% { opacity: 0.95; filter: blur(2px) brightness(1); }
+            20% { opacity: 1; filter: blur(3px) brightness(1.2); }
+            40% { opacity: 0.9; filter: blur(2px) brightness(0.9); }
+            60% { opacity: 1; filter: blur(4px) brightness(1.3); }
+            80% { opacity: 0.85; filter: blur(2px) brightness(1.1); }
+            100% { opacity: 0.95; filter: blur(2px) brightness(1); }
+          }
+          .saber-blade {
+            animation: flicker 0.15s infinite;
+          }
+          path, rect, circle, ellipse {
+            transition: fill 0.3s ease-in-out, stroke 0.3s ease-in-out, transform 0.3s ease-in-out, opacity 0.3s ease-in-out;
+          }
+          @keyframes chainSway {
+            0%, 100% { transform: rotate(-1.5deg) translateY(0); }
+            50% { transform: rotate(1.5deg) translateY(8px); }
+          }
+          .chain-assembly {
+            animation: chainSway 5s infinite ease-in-out;
+            transform-origin: 500px 750px;
+          }
+          @keyframes pupilDilation {
+            0%, 100% { transform: scale(1.1); }
+            50% { transform: scale(0.9); }
+          }
+          .high-pupil {
+            animation: pupilDilation 4s infinite ease-in-out;
+            transform-origin: center;
+          }
+          @keyframes smokeDriftLarge {
+            0% { transform: translate(0, 0) scale(1); opacity: 0; }
+            15% { opacity: 0.5; }
+            80% { opacity: 0.2; }
+            100% { transform: translate(120px, 800px) scale(5); opacity: 0; }
+          }
+          .smoke-puff-large {
+            animation: smokeDriftLarge 10s infinite ease-out;
+          }
+          @keyframes emberPulse {
+            0%, 100% { filter: brightness(1); }
+            50% { filter: brightness(1.5) drop-shadow(0 0 10px #ef4444); }
+          }
+          .ember-tip {
+            animation: emberPulse 2s infinite ease-in-out;
+          }
+          @keyframes droolWobble {
+            0%, 100% { transform: scaleX(1) scaleY(1); }
+            50% { transform: scaleX(1.05) scaleY(1.1); }
+          }
+          @keyframes droolDrip {
+            0% { transform: translateY(0) scale(0.8); opacity: 0; }
+            20% { opacity: 0.8; }
+            80% { opacity: 0.5; }
+            100% { transform: translateY(120px) scale(1.2); opacity: 0; }
+          }
+          .drool-main {
+            animation: droolWobble 3s infinite ease-in-out;
+            transform-origin: top center;
+          }
+          .drool-drip-active {
+            animation: droolDrip 4s infinite ease-in;
+          }
+          @keyframes flyOffLeft {
+            0% { transform: translate(580px, 755px) rotate(15deg); opacity: 1; }
+            100% { transform: translate(-2000px, 400px) rotate(-180deg); opacity: 0; }
+          }
+          .cigar-tossing {
+            animation: flyOffLeft 1s forwards cubic-bezier(0.4, 0, 0.2, 1);
+            transform-origin: center;
+          }
+        </style><defs><filter id="smokeBlurLarge"><feGaussianBlur in="SourceGraphic" stdDeviation="25"/></filter><linearGradient id="droolGrad" x1="0%" y1="0%" x2="0%" y2="100%"><stop offset="0%" stop-color="#ffffff" stop-opacity="0.8"/><stop offset="50%" stop-color="#e0f2fe" stop-opacity="0.4"/><stop offset="100%" stop-color="#bae6fd" stop-opacity="0.2"/></linearGradient><linearGradient id="rastaRed" x1="0%" y1="0%" x2="0%" y2="100%"><stop offset="0%" stop-color="#ef4444"/><stop offset="100%" stop-color="#b91c1c"/></linearGradient><linearGradient id="rastaYellow" x1="0%" y1="0%" x2="0%" y2="100%"><stop offset="0%" stop-color="#facc15"/><stop offset="100%" stop-color="#ca8a04"/></linearGradient><linearGradient id="rastaGreen" x1="0%" y1="0%" x2="0%" y2="100%"><stop offset="0%" stop-color="#22c55e"/><stop offset="100%" stop-color="#15803d"/></linearGradient><linearGradient id="cigarGrad" x1="0%" y1="0%" x2="0%" y2="100%"><stop offset="0%" stop-color="#451a03"/><stop offset="50%" stop-color="#78350f"/><stop offset="100%" stop-color="#451a03"/></linearGradient><radialGradient id="emberGrad"><stop offset="0%" stop-color="#fef08a"/><stop offset="40%" stop-color="#f97316"/><stop offset="70%" stop-color="#ef4444"/><stop offset="100%" stop-color="#450a0a"/></radialGradient><linearGradient id="diamondFacet" x1="0%" y1="0%" x2="100%" y2="100%"><stop offset="0%" stop-color="#ffffff"/><stop offset="40%" stop-color="#d1d5db"/><stop offset="60%" stop-color="#ffffff"/><stop offset="100%" stop-color="#9ca3af"/></linearGradient><linearGradient id="silverBling" x1="0%" y1="0%" x2="100%" y2="100%"><stop offset="0%" stop-color="#e5e7eb"/><stop offset="25%" stop-color="#94a3b8"/><stop offset="50%" stop-color="#f8fafc"/><stop offset="75%" stop-color="#cbd5e1"/><stop offset="100%" stop-color="#475569"/></linearGradient><linearGradient id="roseGoldPendant" x1="0%" y1="0%" x2="100%" y2="100%"><stop offset="0%" stop-color="#fda4af"/><stop offset="30%" stop-color="#f43f5e"/><stop offset="50%" stop-color="#fff1f2"/><stop offset="70%" stop-color="#be123c"/><stop offset="100%" stop-color="#9f1239"/></linearGradient><linearGradient id="goldPendantGrad" x1="0%" y1="0%" x2="100%" y2="100%"><stop offset="0%" stop-color="#fef08a"/><stop offset="30%" stop-color="#eab308"/><stop offset="50%" stop-color="#fef9c3"/><stop offset="70%" stop-color="#a16207"/><stop offset="100%" stop-color="#854d0e"/></linearGradient><linearGradient id="aquabberryDiamond" x1="0%" y1="0%" x2="100%" y2="100%"><stop offset="0%" stop-color="#ccfbf1"/><stop offset="20%" stop-color="#5eead4"/><stop offset="50%" stop-color="#ffffff"/><stop offset="80%" stop-color="#0d9488"/><stop offset="100%" stop-color="#2dd4bf"/></linearGradient><linearGradient id="goldGrill" x1="0%" y1="0%" x2="100%" y2="100%"><stop offset="0%" stop-color="#fef08a"/><stop offset="20%" stop-color="#eab308"/><stop offset="50%" stop-color="#fef9c3"/><stop offset="80%" stop-color="#a16207"/><stop offset="100%" stop-color="#ca8a04"/></linearGradient><linearGradient id="opalGrill" x1="0%" y1="0%" x2="100%" y2="100%"><stop offset="0%" stop-color="#ffffff"/><stop offset="20%" stop-color="#e0f2fe"/><stop offset="35%" stop-color="#fde68a"/><stop offset="50%" stop-color="#f9a8d4"/><stop offset="65%" stop-color="#6ee7b7"/><stop offset="80%" stop-color="#c084fc"/><stop offset="100%" stop-color="#ffffff"/></linearGradient><linearGradient id="bladeGrad" x1="0%" y1="0%" x2="0%" y2="100%"><stop offset="0%" stop-color="#e5e7eb"/><stop offset="45%" stop-color="#9ca3af"/><stop offset="50%" stop-color="#ffffff"/><stop offset="55%" stop-color="#9ca3af"/><stop offset="100%" stop-color="#4b5563"/></linearGradient><linearGradient id="bladeGold" x1="0%" y1="0%" x2="0%" y2="100%"><stop offset="0%" stop-color="#fef9c3"/><stop offset="45%" stop-color="#eab308"/><stop offset="50%" stop-color="#fef08a"/><stop offset="55%" stop-color="#a16207"/><stop offset="100%" stop-color="#854d0e"/></linearGradient><linearGradient id="bladeAdamant" x1="0%" y1="0%" x2="0%" y2="100%"><stop offset="0%" stop-color="#ccfbf1"/><stop offset="45%" stop-color="#2dd4bf"/><stop offset="50%" stop-color="#ffffff"/><stop offset="55%" stop-color="#0d9488"/><stop offset="100%" stop-color="#042f2e"/></linearGradient><linearGradient id="bladeMythril" x1="0%" y1="0%" x2="0%" y2="100%"><stop offset="0%" stop-color="#dbeafe"/><stop offset="45%" stop-color="#3b82f6"/><stop offset="50%" stop-color="#60a5fa"/><stop offset="55%" stop-color="#1d4ed8"/><stop offset="100%" stop-color="#1e3a8a"/></linearGradient><radialGradient id="bloodGrad"><stop offset="0%" stop-color="#ef4444"/><stop offset="70%" stop-color="#991b1b"/><stop offset="100%" stop-color="#7f1d1d"/></radialGradient><linearGradient id="saberCore" x1="0%" y1="0%" x2="100%" y2="0%"><stop offset="0%" stop-color="#a855f7"/><stop offset="50%" stop-color="#ffffff"/><stop offset="100%" stop-color="#a855f7"/></linearGradient><linearGradient id="skinGrad" x1="0%" y1="0%" x2="100%" y2="100%"><stop offset="0%" stop-color="#3b82f6"/><stop offset="100%" stop-color="#1e40af"/></linearGradient><linearGradient id="silkGrad" x1="0%" y1="0%" x2="100%" y2="100%"><stop offset="0%" stop-color="#444"/><stop offset="30%" stop-color="#111"/><stop offset="70%" stop-color="#222"/><stop offset="100%" stop-color="#555"/></linearGradient><linearGradient id="royalGreenSilkGrad" x1="0%" y1="0%" x2="100%" y2="100%"><stop offset="0%" stop-color="#064e3b"/><stop offset="30%" stop-color="#065f46"/><stop offset="50%" stop-color="#34d399"/><stop offset="70%" stop-color="#059669"/><stop offset="100%" stop-color="#064e3b"/></linearGradient><linearGradient id="royalPurpleSilkGrad" x1="0%" y1="0%" x2="100%" y2="100%"><stop offset="0%" stop-color="#4c1d95"/><stop offset="30%" stop-color="#5b21b6"/><stop offset="50%" stop-color="#a78bfa"/><stop offset="70%" stop-color="#7c3aed"/><stop offset="100%" stop-color="#4c1d95"/></linearGradient><clipPath id="ragSilkClip"><path d="M170 450 C165 220 410 100 500 100 C590 100 835 220 830 450 Z"/></clipPath><clipPath id="ragTailClip"><path d="M825 420 Q930 480 885 670 L845 645 Q865 510 790 420 Z"/></clipPath><clipPath id="bladeClip"><path d="M0 0 L280 15 Q320 25 280 40 L0 55 Z"/></clipPath><clipPath id="steakKnifeClip"><path d="M 0,-15 L 200,-12 Q 235,0 210,12 Q 150,15 0,15 Z"/></clipPath><clipPath id="eyeClipLeft"><ellipse cx="385" cy="580" rx="45" ry="75"/></clipPath><clipPath id="eyeClipRight"><ellipse cx="615" cy="580" rx="45" ry="75"/></clipPath></defs><circle cx="500" cy="580" r="360" fill="black"/><circle cx="500" cy="580" r="335" fill="#1e50ff"/><circle cx="500" cy="580" r="350" stroke="black" stroke-width="20" fill="none"/><g><g><ellipse cx="385" cy="580" rx="45" ry="75" fill="black" stroke="#000" stroke-width="15"/><ellipse cx="395" cy="545" rx="8" ry="12" fill="white"/><ellipse cx="615" cy="580" rx="45" ry="75" fill="black" stroke="#000" stroke-width="15"/><ellipse cx="625" cy="545" rx="8" ry="12" fill="white"/></g><g opacity="0.3"><circle cx="760" cy="560" r="10" fill="white"/><circle cx="785" cy="585" r="14" fill="white"/><circle cx="765" cy="610" r="10" fill="white"/></g><g transform="translate(305, 710)"><g><g transform="translate(10, 27.5) rotate(-10)"><rect width="50" height="60" rx="4" fill="url(#diamondFacet)" stroke="#333" stroke-width="2"/><path d="M0 0 L50 60 M50 0 L0 60" stroke="white" stroke-width="1" opacity="0.3"/><path d="M25 0 L25 60 M0 30 L50 30" stroke="white" stroke-width="1" opacity="0.2"/><circle cx="10" cy="10" r="2" fill="white" class="sparkle-dot" style="animation-delay: 0s;"/><circle cx="40" cy="50" r="1.5" fill="white" class="sparkle-dot" style="animation-delay: 0s;"/><rect x="5" y="5" width="40" height="15" fill="white" opacity="0.4" rx="2"/></g><g transform="translate(75, 22.5) rotate(-6)"><rect width="50" height="60" rx="4" fill="url(#diamondFacet)" stroke="#333" stroke-width="2"/><path d="M0 0 L50 60 M50 0 L0 60" stroke="white" stroke-width="1" opacity="0.3"/><path d="M25 0 L25 60 M0 30 L50 30" stroke="white" stroke-width="1" opacity="0.2"/><circle cx="10" cy="10" r="2" fill="white" class="sparkle-dot" style="animation-delay: 0.3s;"/><circle cx="40" cy="50" r="1.5" fill="white" class="sparkle-dot" style="animation-delay: 0.5s;"/><rect x="5" y="5" width="40" height="15" fill="white" opacity="0.4" rx="2"/></g><g transform="translate(140, 17.5) rotate(-2)"><rect width="50" height="60" rx="4" fill="url(#diamondFacet)" stroke="#333" stroke-width="2"/><path d="M0 0 L50 60 M50 0 L0 60" stroke="white" stroke-width="1" opacity="0.3"/><path d="M25 0 L25 60 M0 30 L50 30" stroke="white" stroke-width="1" opacity="0.2"/><circle cx="10" cy="10" r="2" fill="white" class="sparkle-dot" style="animation-delay: 0.6s;"/><circle cx="40" cy="50" r="1.5" fill="white" class="sparkle-dot" style="animation-delay: 1s;"/><rect x="5" y="5" width="40" height="15" fill="white" opacity="0.4" rx="2"/></g><g transform="translate(205, 17.5) rotate(2)"><rect width="50" height="60" rx="4" fill="url(#diamondFacet)" stroke="#333" stroke-width="2"/><path d="M0 0 L50 60 M50 0 L0 60" stroke="white" stroke-width="1" opacity="0.3"/><path d="M25 0 L25 60 M0 30 L50 30" stroke="white" stroke-width="1" opacity="0.2"/><circle cx="10" cy="10" r="2" fill="white" class="sparkle-dot" style="animation-delay: 0.9s;"/><circle cx="40" cy="50" r="1.5" fill="white" class="sparkle-dot" style="animation-delay: 1.5s;"/><rect x="5" y="5" width="40" height="15" fill="white" opacity="0.4" rx="2"/></g><g transform="translate(270, 22.5) rotate(6)"><rect width="50" height="60" rx="4" fill="url(#diamondFacet)" stroke="#333" stroke-width="2"/><path d="M0 0 L50 60 M50 0 L0 60" stroke="white" stroke-width="1" opacity="0.3"/><path d="M25 0 L25 60 M0 30 L50 30" stroke="white" stroke-width="1" opacity="0.2"/><circle cx="10" cy="10" r="2" fill="white" class="sparkle-dot" style="animation-delay: 1.2s;"/><circle cx="40" cy="50" r="1.5" fill="white" class="sparkle-dot" style="animation-delay: 2s;"/><rect x="5" y="5" width="40" height="15" fill="white" opacity="0.4" rx="2"/></g><g transform="translate(335, 27.5) rotate(10)"><rect width="50" height="60" rx="4" fill="url(#diamondFacet)" stroke="#333" stroke-width="2"/><path d="M0 0 L50 60 M50 0 L0 60" stroke="white" stroke-width="1" opacity="0.3"/><path d="M25 0 L25 60 M0 30 L50 30" stroke="white" stroke-width="1" opacity="0.2"/><circle cx="10" cy="10" r="2" fill="white" class="sparkle-dot" style="animation-delay: 1.5s;"/><circle cx="40" cy="50" r="1.5" fill="white" class="sparkle-dot" style="animation-delay: 2.5s;"/><rect x="5" y="5" width="40" height="15" fill="white" opacity="0.4" rx="2"/></g></g></g></g><g style="opacity: 1; pointer-events: auto;"><g transform="translate(80, 820) rotate(-45)"><rect x="-100" y="-20" width="140" height="40" rx="6" fill="#111" stroke="black" stroke-width="3"/><g transform="translate(-80, 0)"><ellipse cx="20" cy="-15" rx="25" ry="15" fill="#1e50ff" stroke="black" stroke-width="2" transform="rotate(-15)"/><rect x="0" y="-25" width="22" height="50" rx="10" fill="url(#skinGrad)" stroke="black" stroke-width="2"/><rect x="25" y="-25" width="22" height="50" rx="10" fill="url(#skinGrad)" stroke="black" stroke-width="2"/><rect x="50" y="-25" width="22" height="50" rx="10" fill="url(#skinGrad)" stroke="black" stroke-width="2"/><rect x="75" y="-25" width="22" height="50" rx="10" fill="url(#skinGrad)" stroke="black" stroke-width="2"/></g><rect x="35" y="-35" width="15" height="70" rx="4" fill="#222" stroke="black" stroke-width="2"/><g transform="translate(50, -28)"><path d="M0 0 L280 15 Q320 25 280 40 L0 55 Z" fill="url(#bladeGrad)" stroke="#111" stroke-width="3"/><path d="M20 22 L240 28" stroke="#000" stroke-width="2" opacity="0.3" stroke-linecap="round"/><path d="M10 50 L270 38" stroke="white" stroke-width="1" opacity="0.5"/><g clip-path="url(#bladeClip)"><rect x="-100" y="-50" width="40" height="200" fill="white" opacity="0.4" class="blade-glint"/></g></g></g></g><g style="opacity: 0; pointer-events: none;"><g transform="translate(130, 780)"><g><rect x="-35" y="-45" width="70" height="25" rx="12" fill="url(#skinGrad)" stroke="black" stroke-width="3"/><rect x="-35" y="-15" width="70" height="25" rx="12" fill="url(#skinGrad)" stroke="black" stroke-width="3"/></g><g transform="translate(0, 0)"><rect x="-20" y="-120" width="40" height="180" rx="6" fill="#666" stroke="black" stroke-width="3"/><rect x="-20" y="-100" width="40" height="8" fill="black"/><rect x="-20" y="-80" width="40" height="8" fill="black"/><rect x="-20" y="-60" width="40" height="8" fill="black"/><rect x="-20" y="-40" width="40" height="8" fill="black"/><rect x="-20" y="-20" width="40" height="8" fill="black"/><rect x="-20" y="0" width="40" height="8" fill="black"/><rect x="-20" y="20" width="40" height="8" fill="black"/><rect x="-20" y="40" width="40" height="8" fill="black"/><rect x="-18" y="-115" width="4" height="170" fill="#eab308" opacity="0.6"/><rect x="14" y="-115" width="4" height="170" fill="#eab308" opacity="0.6"/><rect x="-25" y="-140" width="50" height="30" rx="4" fill="#333" stroke="black" stroke-width="3"/></g><g><ellipse cx="25" cy="-20" rx="28" ry="18" fill="#1e50ff" stroke="black" stroke-width="3" transform="rotate(25)"/><rect x="-35" y="15" width="70" height="25" rx="12" fill="url(#skinGrad)" stroke="black" stroke-width="3"/><rect x="-35" y="45" width="70" height="25" rx="12" fill="url(#skinGrad)" stroke="black" stroke-width="3"/></g><g transform="translate(0, -140)"><rect x="-25" y="-600" width="50" height="600" rx="25" fill="#a855f7" opacity="0.6" class="saber-blade" style="filter: blur(20px);"/><rect x="-18" y="-590" width="36" height="590" rx="18" fill="#a855f7" opacity="0.8" class="saber-blade" style="filter: blur(8px);"/><rect x="-10" y="-580" width="20" height="580" rx="10" fill="url(#saberCore)" class="saber-blade"/></g></g></g><g><g><path d="M150 460 C140 190 400 60 500 60 C600 60 860 190 850 460 L150 460 Z" fill="black"/><path d="M170 450 C165 220 410 100 500 100 C590 100 835 220 830 450 Z" fill="url(#silkGrad)"/><path d="M500 100 Q520 270 500 450" stroke="black" stroke-width="12" stroke-linecap="round" opacity="0.8" fill="none"/><path d="M500 100 Q520 270 500 450" stroke="white" stroke-width="2" stroke-linecap="round" opacity="0.2" fill="none"/><path d="M155 400 Q500 360 845 400 L845 460 Q500 420 155 460 Z" fill="black"/><path d="M170 415 Q500 380 830 415 L830 445 Q500 410 170 445 Z" fill="#333" opacity="1"/><path d="M840 420 Q950 490 900 690 L850 660 Q880 520 800 420 Z" fill="black"/><path d="M825 420 Q930 480 885 670 L845 645 Q865 510 790 420 Z" fill="url(#silkGrad)"/><path d="M300 190 Q400 140 450 160" stroke="white" stroke-width="4" opacity="0.1" fill="none"/><path d="M600 190 Q700 240 750 290" stroke="white" stroke-width="6" opacity="0.1" fill="none"/></g></g></svg>
